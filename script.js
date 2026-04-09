@@ -710,7 +710,7 @@ function init() {
   resetGameState();
   bindControls();
 
-  showOverlay("Pressione Iniciar", "Use teclado ou botoes de toque.");
+  showOverlay("Pressione Iniciar", "Use teclado ou botões de toque.");
   render();
 
   if (!animationId) {
